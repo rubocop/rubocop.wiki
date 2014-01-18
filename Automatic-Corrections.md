@@ -126,7 +126,7 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * UnlessElse
 * VariableName
 
-### Already support auto-correct
+## Already support auto-correct
 * Alias
 * AlignArray
 * AlignHash
