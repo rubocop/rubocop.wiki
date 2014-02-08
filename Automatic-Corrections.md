@@ -4,21 +4,17 @@ The `-a` / `--auto-correct` option makes RuboCop correct a number of offences au
 
 A division of cops into categories based on the revision
 ```
-commit ed842789c1e1e06e51a291d494a1dfd41dca09c9
-Merge: 3edb176 343b106
+commit 6c571166e87ca487a17e491fb06fc0aba5ebc128
+Merge: 4d3af31 e47e9ac
 Author: Bozhidar Batsov <bozhidar@batsov.com>
-Date:   Thu Jan 16 11:45:48 2014 -0800
+Date:   Sat Feb 8 09:26:56 2014 +0200
 ```
 
 ## Planned to support auto-correct and listed in [#743](https://github.com/bbatsov/rubocop/issues/743)
-* AccessModifierIndentation
 * BlockAlignment
-* EmptyLineBetweenDefs
 * IndentationConsistency
 * IndentationWidth
 * Lambda
-* Proc
-* WordArray
 
 ## Should support auto-correct
 * Loop
@@ -43,8 +39,6 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * RaiseArgs
 * RedundantException
 * RegexpLiteral
-* Semicolon
-* SingleLineMethods
 * SymbolArray
 * Tab
 * TrailingComma
@@ -127,6 +121,7 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * VariableName
 
 ## Already support auto-correct
+* AccessModifierIndentation
 * Alias
 * AlignArray
 * AlignHash
@@ -139,6 +134,7 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * CollectionMethods
 * ColonMethodCall
 * DefWithParentheses
+* EmptyLineBetweenDefs
 * EmptyLines
 * EmptyLinesAroundBody
 * EmptyLiteral
@@ -152,9 +148,12 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * NumericLiterals
 * ParenthesesAroundCondition
 * PerlBackrefs
+* Proc
 * RedundantReturn
 * RedundantSelf
+* Semicolon
 * SignalException
+* SingleLineMethods
 * SpaceAfterColon
 * SpaceAfterComma
 * SpaceAfterControlKeyword
@@ -174,3 +173,4 @@ Date:   Thu Jan 16 11:45:48 2014 -0800
 * TrailingWhitespace
 * WhenThen
 * WhileUntilDo
+* WordArray
