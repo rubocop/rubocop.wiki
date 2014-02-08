@@ -1,1 +1,3 @@
-Welcome to the rubocop wiki!
+Welcome to the RuboCop wiki!
+
+[[Automatic Corrections]]
