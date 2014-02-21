@@ -1,5 +1,5 @@
 If you want to see available issues in readme(rdoc) here is recipe:
-***
+
 1. on linux run command below to generate image file:
 
      rubocop --format offences | convert -background black \
