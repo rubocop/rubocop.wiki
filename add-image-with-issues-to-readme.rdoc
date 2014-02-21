@@ -1,0 +1,14 @@
+If you want to see available issues in readme(rdoc) here is recipe:
+***
+1. on linux run command below to generate image file:
+
+     rubocop --format offences | convert -background black \
+     -fill white -font Helvetica -pointsize 22 -border 10 \
+     -bordercolor black -antialias label:@- rubocop.png
+
+2. add link to your readme(rdoc):
+
+     == image with current style issues:
+     link:../raw/development/rubocop.png
+
+3. commit and push.
