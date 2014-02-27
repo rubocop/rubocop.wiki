@@ -29,6 +29,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * For
 * IfUnlessModifier
 * IfWithSemicolon
+* LiteralInInterpolation
 * MultilineIfThen
 * NilComparison
 * Not
@@ -36,6 +37,9 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * RaiseArgs
 * RedundantException
 * RegexpLiteral
+* ScopeArgs
+* SelfAssignment
+* StringConversionInInterpolation
 * SymbolArray
 * Tab
 * TrailingComma
