@@ -4,16 +4,13 @@ The `-a` / `--auto-correct` option makes RuboCop correct a number of offences au
 
 A division of cops into categories based on the revision
 ```
-commit 6c571166e87ca487a17e491fb06fc0aba5ebc128
-Merge: 4d3af31 e47e9ac
-Author: Bozhidar Batsov <bozhidar@batsov.com>
-Date:   Sat Feb 8 09:26:56 2014 +0200
+commit d4639d03ac877db020044bd2f77ba5b933925f28
+Author: Bozhidar Batsov <bozhidar@tradeo.com>
+Date:   Thu Feb 27 11:56:05 2014 +0200
 ```
 
 ## Planned to support auto-correct and listed in [#743](https://github.com/bbatsov/rubocop/issues/743)
 * BlockAlignment
-* IndentationConsistency
-* IndentationWidth
 * Lambda
 
 ## Should support auto-correct
@@ -122,6 +119,7 @@ Date:   Sat Feb 8 09:26:56 2014 +0200
 
 ## Already support auto-correct
 * AccessModifierIndentation
+* ActionFilter
 * Alias
 * AlignArray
 * AlignHash
@@ -134,6 +132,7 @@ Date:   Sat Feb 8 09:26:56 2014 +0200
 * CollectionMethods
 * ColonMethodCall
 * DefWithParentheses
+* DeprecatedClassMethods
 * EmptyLineBetweenDefs
 * EmptyLines
 * EmptyLinesAroundBody
@@ -141,6 +140,10 @@ Date:   Sat Feb 8 09:26:56 2014 +0200
 * FinalNewline
 * HashMethods
 * HashSyntax
+* IndentArray
+* IndentationConsistency
+* IndentationWidth
+* IndentHash
 * LambdaCall
 * LeadingCommentSpace
 * MethodCallParentheses
