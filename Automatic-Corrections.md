@@ -32,7 +32,6 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * LiteralInInterpolation
 * MultilineIfThen
 * NilComparison
-* Not
 * OneLineConditional
 * RaiseArgs
 * RedundantException
@@ -43,7 +42,6 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * SymbolArray
 * Tab
 * TrailingComma
-* VariableInterpolation
 * WhileUntilModifier
 
 ## Would affect other files if auto-corrected
@@ -152,6 +150,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * LeadingCommentSpace
 * MethodCallParentheses
 * MethodDefParentheses
+* Not
 * NumericLiterals
 * ParenthesesAroundCondition
 * PerlBackrefs
@@ -178,6 +177,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * StringLiterals
 * TrailingBlankLines
 * TrailingWhitespace
+* VariableInterpolation
 * WhenThen
 * WhileUntilDo
 * WordArray
