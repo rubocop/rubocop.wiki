@@ -16,7 +16,6 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 ## Should support auto-correct
 * Loop
 * CaseIndentation
-* ClassMethods
 * CommentAnnotation
 * DotPosition
 * EmptyLinesAroundAccessModifier
@@ -133,6 +132,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * CharacterLiteral
 * CollectionMethods
 * ColonMethodCall
+* ClassMethods
 * DefWithParentheses
 * DeprecatedClassMethods
 * EmptyLineBetweenDefs
