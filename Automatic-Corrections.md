@@ -30,14 +30,12 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * IfWithSemicolon
 * LiteralInInterpolation
 * MultilineIfThen
-* NilComparison
 * OneLineConditional
 * RaiseArgs
 * RedundantException
 * RegexpLiteral
 * ScopeArgs
 * SelfAssignment
-* StringConversionInInterpolation
 * SymbolArray
 * Tab
 * TrailingComma
@@ -150,6 +148,8 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * LeadingCommentSpace
 * MethodCallParentheses
 * MethodDefParentheses
+* NilComparison
+* NonNilCheck
 * Not
 * NumericLiterals
 * ParenthesesAroundCondition
@@ -174,6 +174,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * SpaceInsideHashLiteralBraces
 * SpaceInsideParens
 * SpecialGlobalVars
+* StringConversionInInterpolation
 * StringLiterals
 * TrailingBlankLines
 * TrailingWhitespace
