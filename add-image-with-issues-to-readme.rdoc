@@ -13,4 +13,9 @@ If you want to see available issues in readme(rdoc) here is recipe:
 
 3. commit and push.
 
+4. If you use this command for every deploy. then deploy time grow a bit.
+   to avoid this use something like:
+      nohup `command_from_point_1` &
+   this will execute generation in background and unlink it from tty
+
 *convert* is a part of ImageMagick package install it if you don't have
