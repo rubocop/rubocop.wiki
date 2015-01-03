@@ -2,7 +2,7 @@ The `-a` / `--auto-correct` option makes RuboCop correct a number of offences au
 
 # Current status
 
-A division of cops into categories based on the revision
+A division of cops into categories based on [revision 372b93b](https://github.com/bbatsov/rubocop/commit/372b93b40a08c86c63be32000fd878fc1ed17dce)
 ```
 commit 372b93b40a08c86c63be32000fd878fc1ed17dce
 Author: Bozhidar Batsov <bozhidar@tradeo.com>
