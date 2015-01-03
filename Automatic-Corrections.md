@@ -4,21 +4,18 @@ The `-a` / `--auto-correct` option makes RuboCop correct a number of offences au
 
 A division of cops into categories based on the revision
 ```
-commit d4639d03ac877db020044bd2f77ba5b933925f28
+commit 372b93b40a08c86c63be32000fd878fc1ed17dce
 Author: Bozhidar Batsov <bozhidar@tradeo.com>
-Date:   Thu Feb 27 11:56:05 2014 +0200
+Date:   Wed Dec 31 10:08:51 2014 +0200
 ```
 
 ## Planned to support auto-correct and listed in [#743](https://github.com/bbatsov/rubocop/issues/743)
-* BlockAlignment
+
 * Lambda
 
 ## Should support auto-correct
-* Loop
 * CaseIndentation
 * CommentAnnotation
-* DotPosition
-* EmptyLinesAroundAccessModifier
 * EndOfLine
 * EvenOdd
 * FavorJoin
@@ -29,7 +26,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * IfUnlessModifier
 * IfWithSemicolon
 * LiteralInInterpolation
-* MultilineIfThen
+* Loop
 * OneLineConditional
 * RaiseArgs
 * RedundantException
@@ -37,8 +34,6 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * ScopeArgs
 * SelfAssignment
 * SymbolArray
-* Tab
-* TrailingComma
 * WhileUntilModifier
 
 ## Would affect other files if auto-corrected
@@ -126,6 +121,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * AndOr
 * Attr
 * Blocks
+* BlockAlignment
 * BracesAroundHashParameters
 * CharacterLiteral
 * CollectionMethods
@@ -133,8 +129,10 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * ClassMethods
 * DefWithParentheses
 * DeprecatedClassMethods
+* DotPosition
 * EmptyLineBetweenDefs
 * EmptyLines
+* EmptyLinesAroundAccessModifier
 * EmptyLinesAroundBody
 * EmptyLiteral
 * FinalNewline
@@ -148,6 +146,7 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * LeadingCommentSpace
 * MethodCallParentheses
 * MethodDefParentheses
+* MultilineIfThen
 * NilComparison
 * NonNilCheck
 * Not
@@ -176,7 +175,9 @@ Date:   Thu Feb 27 11:56:05 2014 +0200
 * SpecialGlobalVars
 * StringConversionInInterpolation
 * StringLiterals
+* Tab
 * TrailingBlankLines
+* TrailingComma
 * TrailingWhitespace
 * VariableInterpolation
 * WhenThen
