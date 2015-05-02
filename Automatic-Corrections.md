@@ -28,7 +28,6 @@ Date:   Wed Dec 31 10:08:51 2014 +0200
 * Loop
 * OneLineConditional
 * RaiseArgs
-* RedundantException
 * RegexpLiteral
 * ScopeArgs
 * SelfAssignment
